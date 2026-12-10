@@ -1,0 +1,22 @@
+name = "internals-of-lean"
+version = "0.1.0"
+defaultTargets = ["InternalsOfLean", "Comparator"]
+
+# The talk: one file per part, all importing the running example.
+[[lean_lib]]
+name = "InternalsOfLean"
+
+# A challenge, an honest solution and three dishonest ones, for `comparator`.
+[[lean_lib]]
+name = "Comparator"
+globs = ["Comparator.+"]
+
+# Files that cheat. Not built by `lake build`; build them explicitly.
+[[lean_lib]]
+name = "Cheats"
+globs = ["Cheats.+"]
+
+# `lake exe verify ...`: export + independent checking, on any OS.
+[[lean_exe]]
+name = "verify"
+root = "Verify"

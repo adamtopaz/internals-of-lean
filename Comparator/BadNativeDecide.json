@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Comparator.Challenge",
+  "solution_module": "Comparator.BadNativeDecide",
+  "theorem_names": ["sum_of_odds"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
